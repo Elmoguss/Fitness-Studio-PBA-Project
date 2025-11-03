@@ -1,0 +1,73 @@
+/* General Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+  background: linear-gradient(135deg, #FFDEE9, #B5FFFC); /* catchy gradient */
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1a1a1a !important; /* dark with contrast */
+}
+
+.navbar-brand, .nav-link {
+  color: #fff !important;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  color: #FF4081 !important; /* highlight current page */
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #FF6F61, #FFB347);
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* Service / Program Cards */
+.service-box {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  background-color: #FFEFD5; /* light, bright hover effect */
+}
+
+/* About Us Buttons */
+.btn-outline-success, .btn-outline-warning, .btn-outline-primary {
+  font-weight: bold;
+  border-width: 2px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.btn-outline-warning:hover {
+  background-color: #ffc107;
+  color: #fff;
+}
+
+.btn-outline-primary:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: #fff;
+}
